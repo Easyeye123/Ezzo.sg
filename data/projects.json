@@ -1,0 +1,21 @@
+{
+  "projects": [
+    {
+      "id": "bukit-timah-bungalow-windows-doors",
+      "title": "Bukit Timah Bungalow — Windows & Doors",
+      "location": "Bukit Timah, Singapore",
+      "category": "Bungalow / Landed",
+      "description": "Whole-house aluminium glazing for a Bukit Timah bungalow renovation: thermal-break casement windows, slim-frame sliding doors, a folding-door opening to the garden and high-level windows over the void. Insulated glass units selected to support thermal performance and acoustic comfort.",
+      "alt": "EZZO aluminium windows and doors installed at a Bukit Timah bungalow",
+      "images": [
+        { "url": "/images/projects/bukit-timah/exterior-folding-door.jpg", "alt": "Exterior aluminium folding door at Bukit Timah bungalow" },
+        { "url": "/images/projects/bukit-timah/dining-room-sliding-door.jpg", "alt": "Slim-frame aluminium sliding door in the dining room" },
+        { "url": "/images/projects/bukit-timah/double-height-void-installation.jpg", "alt": "Double-height aluminium glazing in the void" },
+        { "url": "/images/projects/bukit-timah/high-level-windows-installation.jpg", "alt": "High-level aluminium windows above the living area" },
+        { "url": "/images/projects/bukit-timah/interior-glass-partition.jpg", "alt": "Slim-frame aluminium interior glass partition" }
+      ],
+      "created": "2025-09-01T00:00:00+08:00",
+      "updated": "2025-09-01T00:00:00+08:00"
+    }
+  ]
+}

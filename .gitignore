@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+portfolio-admin/config/admin.json
+portfolio-admin/config/lockout.json
+portfolio-admin/sessions/sess_*
+data/contact-fallback.log
+data/contact-rate.json
+images/projects/uploads/*
+!images/projects/uploads/.gitkeep

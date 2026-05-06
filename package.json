@@ -1,0 +1,18 @@
+{
+  "name": "ezzo-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EZZO.SG — Premium aluminium doors, windows and skylights for Singapore. Static, cPanel-deployable HTML/CSS/JS site with a PHP portfolio admin and contact endpoint. The project root IS the deploy target — no build step is required. A minimal Vite dev server is included for local preview and live reload.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview --host",
+    "build": "echo 'Static site — nothing to build. Upload the project root to cPanel public_html/.' && exit 0",
+    "lint:json": "node scripts/lint-json.mjs",
+    "lint:php": "find portfolio-admin contact.php -name '*.php' -exec php -l {} +",
+    "qa": "node scripts/qa.mjs"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}

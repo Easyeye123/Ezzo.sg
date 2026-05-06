@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /portfolio-admin/
+Disallow: /admin/
+Disallow: /data/
+Disallow: /_scripts_internal/
+
+Sitemap: https://www.ezzo.sg/sitemap.xml
