@@ -104,6 +104,38 @@ $ npm run lint:php    # syntax OK on every *.php
 
 See `SEO_CHECKLIST.md` for the manual checklist that was applied per page.
 
+## Workflow SOP applied
+
+This site is delivered against the Ezzogenics future-website SOP at
+`docs/EZZOGENICS_WEBSITE_WORKFLOW.md`. Highlights applied:
+
+- Contractor-based-company tone — practical, technical, factual; written for
+  homeowners, consultants, facility managers, architects, developers, and
+  commercial clients.
+- No flamboyant claims. "Performance Guarantees" → "Performance Attributes",
+  "Quality Guarantee" → "Material & Build Quality", "transform" / "superior"
+  / "finest" replaced with qualified wording ("designed to", "specified to
+  project requirements", "subject to product selection and site conditions",
+  "where required by consultant/supplier specification").
+- Authoritative citation list at `docs/TECHNICAL_REFERENCES.md` covering
+  BCA / SCDF / NEA / URA / JTC, SS / ISO / EN / ASTM standards, plus
+  supplier datasheets for the PA66 thermal break, 6063-T5 alloy and IGU
+  build-up. Inline external URLs are added only where confirmed; the rest
+  remain in the technical reference notes file.
+- Imagery: home category cards, home blog cards, blog hub thumbnails, and
+  the previous "coming soon" project placeholders now use real photos from
+  `images/products/` and `images/projects/bukit-timah/`. Technical
+  cross-section diagrams (IGU, thermal-break) are kept inside long-form
+  blog articles where they explain a concept.
+- Project placeholders for unbuilt Orchard / Holland-Road projects have
+  been removed and replaced with neutral "Reference Category" cards
+  pointing to the products pages, so the site does not imply projects
+  that have not been confirmed.
+- Admin storage stays local in `data/projects.json` (SOP Option B) until
+  a server-side Google Drive integration is configured outside the repo.
+  Google OAuth tokens, service-account keys, `.env` and credentials are
+  never committed.
+
 ## Caveats
 
 - `contact.php` uses PHP `mail()`. Some cPanel hosts reject mail unless the

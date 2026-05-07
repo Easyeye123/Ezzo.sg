@@ -81,6 +81,32 @@ npm run lint:php    # php -l on every *.php
   (`https://wa.me/6596320750`).
 - Admin is **never** in the public sitemap or main nav.
 
+## Workflow SOP & technical references
+
+- `docs/EZZOGENICS_WEBSITE_WORKFLOW.md` — Ezzogenics future-website workflow
+  README (the SOP this site is built against). Use this for every new
+  Ezzogenics website: React default, contractor-company tone, cPanel admin
+  with TOTP, photo-first imagery, careful technical wording, SEO H1/H2 +
+  meta + canonical + social meta checklist, source-zip rules, GitHub push
+  rules.
+- `docs/TECHNICAL_REFERENCES.md` — Source list for technical, regulatory,
+  standards, safety, and material claims used on the public site. Includes
+  BCA, SCDF, NEA, URA, JTC, SS / ISO / EN / ASTM, plus supplier datasheets
+  (PA66 thermal break, 6063-T5 alloy, IGU build-up). URLs marked `TODO`
+  must be confirmed before they are added inline.
+
+## Admin database / Google Drive note
+
+Per the Ezzogenics future-website SOP, admin/master content storage should
+sync with Google Drive under `david@ezzogenics.com`. EZZO.SG ships in
+**Option B** mode — local JSON storage at `data/projects.json` with
+admin-side export/import — because the live Drive API integration is not
+configured in this repository. Do **not** commit Google OAuth tokens,
+service-account keys, `.env`, or credentials files to GitHub. Backups of
+`data/projects.json` and `images/projects/uploads/` should be uploaded
+manually to the Drive `david@ezzogenics.com` account until a server-side
+Drive API integration (Option C) is provisioned outside the repo.
+
 ## Versions
 
 See `RELEASE.md` for a changelog.
