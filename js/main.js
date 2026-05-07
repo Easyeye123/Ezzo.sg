@@ -2,6 +2,14 @@
    EZZO.SG — Main JS
    ============================================================ */
 
+document.documentElement.classList.add('js');
+const SITE_ROOT_URL = new URL('../', document.currentScript?.src || window.location.href);
+function siteAsset(path) {
+  const value = String(path || '');
+  if (/^https?:\/\//i.test(value) || value.startsWith('data:')) return value;
+  return new URL(value.replace(/^\/+/, ''), SITE_ROOT_URL).pathname;
+}
+
 // ── Theme Toggle ────────────────────────────────────────────
 (function () {
   const root = document.documentElement;
@@ -118,7 +126,7 @@
 (function () {
   const dyn = document.getElementById('projects-grid-dynamic');
   if (!dyn) return;
-  fetch('/data/projects.json', { cache: 'no-store' })
+  fetch(siteAsset('data/projects.json'), { cache: 'no-store' })
     .then(r => r.ok ? r.json() : { projects: [] })
     .then(data => {
       const list = (data && Array.isArray(data.projects)) ? data.projects : [];
@@ -135,7 +143,7 @@
         img.className = 'project-card__image';
         img.loading = 'lazy';
         img.alt = (p.alt || p.title || '');
-        img.src = (p.images && p.images[0] && p.images[0].url) ? p.images[0].url : '/images/products/project-gallery-overview.jpg';
+        img.src = (p.images && p.images[0] && p.images[0].url) ? siteAsset(p.images[0].url) : siteAsset('images/products/project-gallery-overview.jpg');
         a.appendChild(img);
         const body = document.createElement('div');
         body.className = 'project-card__body';

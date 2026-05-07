@@ -3,6 +3,11 @@
    Pretty-URL routing, root-relative links.
    ============================================================ */
 
+const SITE_ROOT_PATH = new URL('../', document.currentScript?.src || window.location.href).pathname;
+function sitePath(path) {
+  return SITE_ROOT_PATH + String(path || '').replace(/^\/+/, '');
+}
+
 const NAV_HTML = `
 <header class="site-header" role="banner">
   <div class="container">
@@ -41,7 +46,9 @@ const NAV_HTML = `
       </ul>
 
       <div class="nav__actions">
-        <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"></button>
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
         <a href="/contact-us/" class="btn btn--accent">Get a Quote</a>
         <button class="nav__hamburger" aria-expanded="false" aria-label="Open menu">
           <span></span><span></span><span></span>
@@ -125,6 +132,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const footerPlaceholder = document.getElementById('footer-placeholder');
   if (footerPlaceholder) footerPlaceholder.innerHTML = FOOTER_HTML;
+
+  document.querySelectorAll('.site-header a[href^="/"], .site-footer a[href^="/"]').forEach((a) => {
+    a.setAttribute('href', sitePath(a.getAttribute('href')));
+  });
+
+  document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const root = document.documentElement;
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      btn.innerHTML = next === 'dark'
+        ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+        : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    });
+  });
 
   // Mark active nav item
   const here = location.pathname.replace(/\/+$/, '/') || '/';
