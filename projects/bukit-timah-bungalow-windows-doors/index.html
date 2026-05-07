@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bukit Timah Door & Window Project | EZZO.SG</title>
+  <meta name="description" content="View the Bukit Timah bungalow project with EZZO.SG aluminium sliding doors, casement windows, LOW-E IGU glass and Melanite frames.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.ezzo.sg/projects/bukit-timah-bungalow-windows-doors/">
+
+  <meta property="og:title" content="Bukit Timah Door & Window Project | EZZO.SG">
+  <meta property="og:description" content="View the Bukit Timah bungalow project with EZZO.SG aluminium sliding doors, casement windows, LOW-E IGU glass and Melanite frames.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.ezzo.sg/projects/bukit-timah-bungalow-windows-doors/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/theme.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Bukit Timah Bungalow — Full Windows & Doors Replacement",
+    "description": "Complete replacement of all windows and external doors for a two-storey bungalow in Bukit Timah, Singapore.",
+    "author": {
+      "@type": "Organization",
+      "name": "EZZO.SG",
+      "url": "https://www.ezzo.sg"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "EZZO.SG",
+      "logo": { "@type": "ImageObject", "url": "https://www.ezzo.sg/images/logo.png" }
+    },
+    "datePublished": "2026-04-09",
+    "url": "https://www.ezzo.sg/projects/bukit-timah-bungalow-windows-doors/"
+  }
+  </script>
+
+  <style>
+    /* ── Project page layout ── */
+    .project-layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: clamp(var(--space-8), 4vw, var(--space-16));
+      align-items: start;
+    }
+
+    /* Sidebar */
+    .project-sidebar {
+      position: sticky;
+      top: 100px;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-5);
+    }
+    .sidebar-card {
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .sidebar-card__header {
+      background: var(--color-surface-offset);
+      padding: var(--space-4) var(--space-5);
+      font-size: var(--text-xs);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .sidebar-card__body {
+      padding: var(--space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+    }
+    .sidebar-detail {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-1);
+    }
+    .sidebar-detail__label {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-text-faint);
+    }
+    .sidebar-detail__value {
+      font-size: var(--text-sm);
+      color: var(--color-text);
+      font-weight: 500;
+      max-width: unset;
+    }
+    .sidebar-divider {
+      border: none;
+      border-top: 1px solid var(--color-divider);
+      margin: 0;
+    }
+
+    /* Photo gallery */
+    .photo-gallery {
+      display: grid;
+      gap: var(--space-3);
+    }
+    .photo-gallery--2col {
+      grid-template-columns: 1fr 1fr;
+    }
+    .photo-gallery--3col {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+    .photo-gallery--hero {
+      grid-template-columns: 1fr;
+    }
+
+    .photo-slot {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--color-surface-offset-2);
+      border: 2px dashed var(--color-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-3);
+      cursor: pointer;
+      transition: border-color var(--transition-interactive), background var(--transition-interactive);
+    }
+    .photo-slot:hover {
+      border-color: var(--color-primary);
+      background: var(--color-primary-highlight);
+    }
+    .photo-slot--hero { aspect-ratio: 16/9; }
+    .photo-slot--square { aspect-ratio: 4/3; }
+    .photo-slot--portrait { aspect-ratio: 3/4; }
+
+    .photo-slot__icon {
+      width: 48px; height: 48px;
+      background: var(--color-surface-dynamic);
+      border-radius: var(--radius-full);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--color-text-muted);
+    }
+    .photo-slot__label {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      color: var(--color-text-muted);
+      text-align: center;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      max-width: unset;
+    }
+    .photo-slot__sub {
+      font-size: var(--text-xs);
+      color: var(--color-text-faint);
+      text-align: center;
+      max-width: unset;
+    }
+
+    /* Actual uploaded photos */
+    .photo-slot img {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+    .photo-slot--filled {
+      border-style: solid;
+      border-color: var(--color-border);
+      cursor: default;
+    }
+    .photo-slot--filled:hover {
+      background: transparent;
+      border-color: var(--color-border);
+    }
+
+    /* Upload hint banner */
+    .upload-banner {
+      background: var(--color-primary-highlight);
+      border: 1.5px dashed var(--color-primary);
+      border-radius: var(--radius-lg);
+      padding: var(--space-6) var(--space-8);
+      display: flex;
+      align-items: center;
+      gap: var(--space-5);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-8);
+    }
+    .upload-banner__icon {
+      width: 44px; height: 44px;
+      background: rgba(26,58,92,0.12);
+      border-radius: var(--radius-full);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--color-primary);
+      flex-shrink: 0;
+    }
+    .upload-banner__text {
+      flex: 1;
+    }
+    .upload-banner__title {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: var(--space-1);
+    }
+    .upload-banner__sub {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      max-width: 52ch;
+    }
+
+    /* Specs grid */
+    .specs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-4);
+    }
+    .spec-item {
+      padding: var(--space-5);
+      background: var(--color-surface-2);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+    }
+    .spec-item__label {
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-text-faint);
+      margin-bottom: var(--space-2);
+    }
+    .spec-item__value {
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--color-text);
+      max-width: unset;
+    }
+    .spec-item__sub {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      margin-top: var(--space-1);
+      max-width: unset;
+    }
+
+    /* Before/After toggle */
+    .before-after {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .before-after__tabs {
+      display: flex;
+      background: var(--color-surface-offset);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-full);
+      padding: var(--space-1);
+      width: fit-content;
+      margin-bottom: var(--space-4);
+    }
+    .before-after__tab {
+      padding: var(--space-2) var(--space-5);
+      border-radius: var(--radius-full);
+      font-size: var(--text-xs);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      color: var(--color-text-muted);
+      transition: all var(--transition-interactive);
+    }
+    .before-after__tab.active {
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    @media (max-width: 960px) {
+      .project-layout { grid-template-columns: 1fr; }
+      .project-sidebar { position: static; }
+      .specs-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .photo-gallery--2col { grid-template-columns: 1fr; }
+      .photo-gallery--3col { grid-template-columns: 1fr 1fr; }
+      .specs-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div id="nav-placeholder"></div>
+
+<main id="main-content">
+
+  <!-- ── Page Hero ── -->
+  <section class="page-hero" aria-label="Project header">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../projects/">Home</a>
+        <span class="breadcrumb__sep" aria-hidden="true">›</span>
+        <a href="../../projects/">Projects</a>
+        <span class="breadcrumb__sep" aria-hidden="true">›</span>
+        <span aria-current="page">Bukit Timah Bungalow</span>
+      </nav>
+      <div style="display:flex; gap:var(--space-3); flex-wrap:wrap; margin-bottom:var(--space-5);">
+        <span class="tag tag--accent">Featured Project</span>
+        <span class="tag">Bungalow / Landed</span>
+        <span class="tag">Windows</span>
+        <span class="tag">Doors</span>
+      </div>
+      <h1 class="page-hero__title">Bungalow Windows &amp; Doors Replacement</h1>
+      <p class="page-hero__sub" style="display:flex; align-items:center; gap:var(--space-2); flex-wrap:wrap;">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span style="color:rgba(255,255,255,0.7)">Bukit Timah, Singapore · Completed 2026</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Main Content ── -->
+  <section class="section" aria-label="Project details">
+    <div class="container">
+      <div class="project-layout">
+
+        <!-- MAIN COLUMN -->
+        <div>
+
+          <!-- Photo upload notice -->
+          <div class="upload-banner reveal">
+            <div class="upload-banner__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <div class="upload-banner__text">
+              <div class="upload-banner__title">Photos Ready to Upload</div>
+              <div class="upload-banner__sub">Photo slots are reserved below. Share your project photos and we'll replace each placeholder instantly — exterior, interior, detail shots, before &amp; after.</div>
+            </div>
+            <a href="../../contact-us/" class="btn btn--primary" style="font-size:var(--text-xs);">Send Photos</a>
+          </div>
+
+          <!-- Hero photo -->
+          <div class="photo-gallery photo-gallery--hero reveal" style="margin-bottom:var(--space-5);">
+            <div class="photo-slot photo-slot--hero photo-slot--filled" role="img" aria-label="Exterior view of bungalow — 4-panel sliding door system with dark Melanite aluminium frame">
+              <img src="../../images/projects/bukit-timah/exterior-folding-door.jpg" alt="Exterior view of the Bukit Timah bungalow showing the installed 4-panel heavy sliding door system with Melanite dark aluminium frame and garden backdrop" loading="eager">
+            </div>
+          </div>
+
+          <!-- 2-up photos -->
+          <div class="photo-gallery photo-gallery--2col reveal" style="margin-bottom:var(--space-5);">
+            <div class="photo-slot photo-slot--square photo-slot--filled" role="img" aria-label="Dining room interior view — large 4-panel sliding door with roller blinds and marble dining table">
+              <img src="../../images/projects/bukit-timah/dining-room-sliding-door.jpg" alt="Dining room interior showing full-width EZZO sliding door system with external roller blinds, elegant marble dining table in foreground" loading="lazy">
+            </div>
+            <div class="photo-slot photo-slot--square photo-slot--filled" role="img" aria-label="Interior glass partition sliding door dividing living spaces — evening shot">
+              <img src="../../images/projects/bukit-timah/interior-glass-partition.jpg" alt="Interior view of EZZO aluminium-framed glass sliding partition between living areas, evening ambience with warm lighting" loading="lazy">
+            </div>
+          </div>
+
+          <!-- 3-up photos -->
+          <div class="photo-gallery photo-gallery--3col reveal" style="margin-bottom:var(--space-10);">
+            <div class="photo-slot photo-slot--square photo-slot--filled" role="img" aria-label="Double-height void interior — installation in progress, upper clerestory windows and tall sliding door">
+              <img src="../../images/projects/bukit-timah/double-height-void-installation.jpg" alt="Double-height living void showing EZZO upper clerestory windows and full-height sliding door during installation phase" loading="lazy">
+            </div>
+            <div class="photo-slot photo-slot--square photo-slot--filled" role="img" aria-label="High-level fixed windows during installation — scaffolding visible, timber ceiling">
+              <img src="../../images/projects/bukit-timah/high-level-windows-installation.jpg" alt="High-level fixed aluminium windows being installed above the main living space, timber slat ceiling above" loading="lazy">
+            </div>
+            <div class="photo-slot photo-slot--square" role="img" aria-label="More photos coming soon">
+              <div class="photo-slot__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+              <div class="photo-slot__label">More Photos</div>
+              <div class="photo-slot__sub">Additional shots coming soon</div>
+            </div>
+          </div>
+
+          <!-- Project Overview -->
+          <div class="reveal">
+            <div class="section-label">Project Overview</div>
+            <h2 style="font-family:var(--font-display); font-size:var(--text-xl); font-weight:600; margin-bottom:var(--space-5); line-height:1.2;">Full Fenestration Replacement for a Two-Storey Bukit Timah Bungalow</h2>
+
+            <div style="font-size:var(--text-base); color:var(--color-text); line-height:1.8;">
+              <p style="margin-bottom:var(--space-5);">This Bukit Timah bungalow project involved the complete replacement of all existing aluminium windows and external doors across a two-storey detached home. The original timber-framed single-glazed windows were over 20 years old — showing signs of water infiltration, warping, and significant heat gain into the living spaces.</p>
+
+              <p style="margin-bottom:var(--space-5);">The homeowners approached EZZO.SG with three primary goals: improving thermal comfort to reduce air-conditioning costs, upgrading the home's visual character to match a recent interior renovation, and eliminating the persistent water leakage issues they experienced during heavy monsoon rain.</p>
+
+              <p style="margin-bottom:var(--space-5);">Following a comprehensive site survey and measurement exercise, the EZZO team specified a complete system using <strong>TY150 heavy sliding doors</strong> for the main living and dining areas, <strong>PRO110 casement windows</strong> throughout the bedrooms and bathrooms, and a custom-colour Melanite (matte black) anodised finish across all frames — creating a consistent architectural language throughout the property.</p>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <!-- Before/After section -->
+          <div class="reveal">
+            <h3 style="font-family:var(--font-display); font-size:var(--text-xl); font-weight:600; margin-bottom:var(--space-6);">Before &amp; After</h3>
+
+            <div style="margin-bottom:var(--space-4);">
+              <div class="before-after__tabs" role="tablist" aria-label="Before and after photo toggle">
+                <button class="before-after__tab active" role="tab" aria-selected="true" data-panel="before">Before</button>
+                <button class="before-after__tab" role="tab" aria-selected="false" data-panel="after">After</button>
+              </div>
+            </div>
+
+            <div class="photo-gallery photo-gallery--2col">
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Before photo — original windows at front facade">
+                <div class="photo-slot__icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                </div>
+                <div class="photo-slot__label">Before — Original Windows</div>
+                <div class="photo-slot__sub">Front facade before replacement</div>
+              </div>
+              <div class="photo-slot photo-slot--square" role="img" aria-label="After photo — new EZZO system windows and doors">
+                <div class="photo-slot__icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                </div>
+                <div class="photo-slot__label">After — EZZO Installation</div>
+                <div class="photo-slot__sub">New Melanite-finish aluminium system</div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <!-- Products Installed -->
+          <div class="reveal">
+            <div class="section-label">Products Installed</div>
+            <h3 style="font-family:var(--font-display); font-size:var(--text-xl); font-weight:600; margin-bottom:var(--space-6);">System Specification</h3>
+
+            <!-- TY150 -->
+            <div style="background:var(--color-surface-2); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--space-6); margin-bottom:var(--space-4);">
+              <div style="display:flex; align-items:flex-start; gap:var(--space-4); flex-wrap:wrap;">
+                <div style="flex:1; min-width:200px;">
+                  <div style="display:flex; align-items:center; gap:var(--space-3); margin-bottom:var(--space-3);">
+                    <span class="tag tag--primary">Sliding Doors</span>
+                  </div>
+                  <h4 style="font-family:var(--font-display); font-size:var(--text-lg); font-weight:600; color:var(--color-text); margin-bottom:var(--space-2);">TY150 Heavy Sliding Door System</h4>
+                  <p style="font-size:var(--text-sm); color:var(--color-text-muted); line-height:1.65; max-width:52ch;">Installed at the main living area and rear garden access. The TY150's 5.0mm profile wall and 150mm frame width provided the structural rigidity required for the bungalow's large openings, while its maximum 7-metre height capability handled the double-volume living space with ease.</p>
+                </div>
+                <table class="spec-table" style="max-width:280px; flex-shrink:0; font-size:var(--text-xs);">
+                  <tbody>
+                    <tr><th>Profile Wall</th><td>5.0 mm</td></tr>
+                    <tr><th>Frame Width</th><td>150 mm</td></tr>
+                    <tr><th>Max Height</th><td>7,000 mm</td></tr>
+                    <tr><th>Glass</th><td>5mm+27A+5mm LOW-E IGU</td></tr>
+                    <tr><th>Thermal Break</th><td>PA66 Nylon</td></tr>
+                    <tr><th>Screen</th><td>Retractable fly screen</td></tr>
+                    <tr><th>Finish</th><td>Melanite (Matte Black)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- PRO110 -->
+            <div style="background:var(--color-surface-2); border:1px solid var(--color-border); border-radius:var(--radius-lg); padding:var(--space-6); margin-bottom:var(--space-4);">
+              <div style="display:flex; align-items:flex-start; gap:var(--space-4); flex-wrap:wrap;">
+                <div style="flex:1; min-width:200px;">
+                  <div style="display:flex; align-items:center; gap:var(--space-3); margin-bottom:var(--space-3);">
+                    <span class="tag tag--primary">Casement Windows</span>
+                  </div>
+                  <h4 style="font-family:var(--font-display); font-size:var(--text-lg); font-weight:600; color:var(--color-text); margin-bottom:var(--space-2);">PRO110 Casement Window System</h4>
+                  <p style="font-size:var(--text-sm); color:var(--color-text-muted); line-height:1.65; max-width:52ch;">Fitted throughout all bedrooms, bathrooms, study, and utility areas. Inward swing configuration was selected for ease of cleaning from inside, with the tilt-and-turn function providing controlled ventilation without compromising security. High-definition mesh screens included on all operable units.</p>
+                </div>
+                <table class="spec-table" style="max-width:280px; flex-shrink:0; font-size:var(--text-xs);">
+                  <tbody>
+                    <tr><th>Profile Wall</th><td>2.0 mm</td></tr>
+                    <tr><th>Frame Width</th><td>110 mm</td></tr>
+                    <tr><th>Opening</th><td>Inward Swing + Tilt &amp; Turn</td></tr>
+                    <tr><th>Glass</th><td>5mm+20A+5mm LOW-E IGU</td></tr>
+                    <tr><th>Thermal Break</th><td>PA66 Nylon</td></tr>
+                    <tr><th>Hardware</th><td>CMECH multipoint lock</td></tr>
+                    <tr><th>Finish</th><td>Melanite (Matte Black)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Glass -->
+            <div style="background:linear-gradient(135deg, var(--color-primary) 0%, #0a1e35 100%); border-radius:var(--radius-lg); padding:var(--space-6); color:#fff; margin-bottom:var(--space-4);">
+              <div style="display:flex; align-items:flex-start; gap:var(--space-4); flex-wrap:wrap;">
+                <div style="flex:1; min-width:200px;">
+                  <div style="margin-bottom:var(--space-3);"><span class="tag" style="background:rgba(176,138,74,0.3); color:var(--color-accent); border:none;">Glass Technology</span></div>
+                  <h4 style="font-family:var(--font-display); font-size:var(--text-lg); font-weight:600; color:#fff; margin-bottom:var(--space-2);">LOW-E Insulated Glass Units</h4>
+                  <p style="font-size:var(--text-sm); color:rgba(255,255,255,0.75); line-height:1.65; max-width:52ch;">All glazing specified as LOW-E tempered insulated glass to maximise solar heat rejection while maintaining high visible light transmission. The argon-filled cavity provides thermal and acoustic insulation — critical for a bungalow situated along a tree-lined but busy Bukit Timah road.</p>
+                </div>
+                <table style="max-width:280px; flex-shrink:0; font-size:var(--text-xs); border-collapse:collapse; width:100%;">
+                  <tbody>
+                    <tr>
+                      <th style="padding:var(--space-3) var(--space-4); background:rgba(255,255,255,0.08); text-align:left; color:rgba(255,255,255,0.6); font-weight:600; letter-spacing:0.06em; border-bottom:1px solid rgba(255,255,255,0.1);">Specification</th>
+                      <th style="padding:var(--space-3) var(--space-4); background:rgba(255,255,255,0.08); text-align:left; color:rgba(255,255,255,0.6); font-weight:600; letter-spacing:0.06em; border-bottom:1px solid rgba(255,255,255,0.1);">Sliding Doors</th>
+                      <th style="padding:var(--space-3) var(--space-4); background:rgba(255,255,255,0.08); text-align:left; color:rgba(255,255,255,0.6); font-weight:600; letter-spacing:0.06em; border-bottom:1px solid rgba(255,255,255,0.1);">Windows</th>
+                    </tr>
+                    <tr>
+                      <td style="padding:var(--space-3) var(--space-4); color:rgba(255,255,255,0.7); border-bottom:1px solid rgba(255,255,255,0.07);">Configuration</td>
+                      <td style="padding:var(--space-3) var(--space-4); color:#fff; font-weight:600; border-bottom:1px solid rgba(255,255,255,0.07);">5+27A+5mm</td>
+                      <td style="padding:var(--space-3) var(--space-4); color:#fff; font-weight:600; border-bottom:1px solid rgba(255,255,255,0.07);">5+20A+5mm</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:var(--space-3) var(--space-4); color:rgba(255,255,255,0.7); border-bottom:1px solid rgba(255,255,255,0.07);">Coating</td>
+                      <td style="padding:var(--space-3) var(--space-4); color:#fff; font-weight:600; border-bottom:1px solid rgba(255,255,255,0.07);" colspan="2">LOW-E Double Silver</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:var(--space-3) var(--space-4); color:rgba(255,255,255,0.7); border-bottom:1px solid rgba(255,255,255,0.07);">Gas Fill</td>
+                      <td style="padding:var(--space-3) var(--space-4); color:#fff; font-weight:600; border-bottom:1px solid rgba(255,255,255,0.07);" colspan="2">Argon (90%)</td>
+                    </tr>
+                    <tr>
+                      <td style="padding:var(--space-3) var(--space-4); color:rgba(255,255,255,0.7);">Tempered</td>
+                      <td style="padding:var(--space-3) var(--space-4); color:#fff; font-weight:600;" colspan="2">Both panes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <!-- Installation photos -->
+          <div class="reveal">
+            <div class="section-label">Installation Process</div>
+            <h3 style="font-family:var(--font-display); font-size:var(--text-xl); font-weight:600; margin-bottom:var(--space-6);">On-Site Photos</h3>
+
+            <div class="photo-gallery photo-gallery--3col" style="margin-bottom:var(--space-5);">
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Site survey and measurement photo">
+                <div class="photo-slot__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div class="photo-slot__label">Site Survey</div>
+                <div class="photo-slot__sub">Measurement &amp; planning</div>
+              </div>
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Frame installation in progress">
+                <div class="photo-slot__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div class="photo-slot__label">Frame Installation</div>
+                <div class="photo-slot__sub">Aluminium frame fitting</div>
+              </div>
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Glass unit installation photo">
+                <div class="photo-slot__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div class="photo-slot__label">Glass Installation</div>
+                <div class="photo-slot__sub">IGU setting &amp; sealing</div>
+              </div>
+            </div>
+
+            <div class="photo-gallery photo-gallery--2col">
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Completed installation exterior view">
+                <div class="photo-slot__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div class="photo-slot__label">Completed — Exterior</div>
+                <div class="photo-slot__sub">Full front facade view</div>
+              </div>
+              <div class="photo-slot photo-slot--square" role="img" aria-label="Completed installation interior view with natural light">
+                <div class="photo-slot__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>
+                <div class="photo-slot__label">Completed — Interior</div>
+                <div class="photo-slot__sub">Natural light through LOW-E glass</div>
+              </div>
+            </div>
+          </div>
+
+          <hr class="divider">
+
+          <!-- Outcome -->
+          <div class="reveal">
+            <div class="section-label">Project Outcome</div>
+            <h3 style="font-family:var(--font-display); font-size:var(--text-xl); font-weight:600; margin-bottom:var(--space-6);">What the Homeowners Achieved</h3>
+
+            <div class="specs-grid" style="margin-bottom:var(--space-8);">
+              <div class="spec-item">
+                <div class="spec-item__label">Thermal Comfort</div>
+                <div class="spec-item__value">Significantly Improved</div>
+                <div class="spec-item__sub">LOW-E glass reduces solar heat gain by up to 60% compared to single-glazed clear glass</div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-item__label">Water Tightness</div>
+                <div class="spec-item__value">Zero Leaks</div>
+                <div class="spec-item__sub">TY150 windproof shutter system and precision-sealed frames eliminate water infiltration</div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-item__label">Sound Reduction</div>
+                <div class="spec-item__value">~35–38 dB Rw</div>
+                <div class="spec-item__sub">5mm+27A+5mm IGU with argon fill and sealed aluminium frame</div>
+              </div>
+              <div class="spec-item">
+                <div class="spec-item__label">Security</div>
+                <div class="spec-item__value">Multi-Point Locking</div>
+                <div class="spec-item__sub">CMECH hardware on all casement windows; anti-lift hook rail on TY150 sliding doors</div>
+              </div>
+            </div>
+
+            <blockquote class="pull-quote">
+              "The difference in heat is immediately noticeable — the living room used to feel like a greenhouse in the afternoon. Now it's genuinely comfortable with the air-con set two degrees higher than before."
+              <footer style="margin-top:var(--space-4); font-family:var(--font-body); font-style:normal; font-size:var(--text-sm); color:var(--color-text-muted);">— Homeowner, Bukit Timah, 2026</footer>
+            </blockquote>
+          </div>
+
+        </div><!-- /main column -->
+
+        <!-- SIDEBAR -->
+        <aside class="project-sidebar" aria-label="Project summary">
+
+          <!-- Project Summary Card -->
+          <div class="sidebar-card reveal">
+            <div class="sidebar-card__header">Project Summary</div>
+            <div class="sidebar-card__body">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Location</div>
+                <div class="sidebar-detail__value">Bukit Timah, Singapore</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Property Type</div>
+                <div class="sidebar-detail__value">Two-Storey Detached Bungalow</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Scope of Work</div>
+                <div class="sidebar-detail__value">Full windows &amp; external doors replacement</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Completed</div>
+                <div class="sidebar-detail__value">2026</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Products</div>
+                <div class="sidebar-detail__value">TY150 Sliding Doors, PRO110 Casement Windows</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Glass Specification</div>
+                <div class="sidebar-detail__value">LOW-E 5+27A+5mm / 5+20A+5mm IGU</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Frame Finish</div>
+                <div class="sidebar-detail__value">Melanite (Matte Black)</div>
+              </div>
+              <hr class="sidebar-divider">
+              <div class="sidebar-detail">
+                <div class="sidebar-detail__label">Thermal Break</div>
+                <div class="sidebar-detail__value">PA66 Nylon — all frames</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA card -->
+          <div class="sidebar-card reveal reveal--delay-1">
+            <div class="sidebar-card__header">Similar Project?</div>
+            <div class="sidebar-card__body">
+              <p style="font-size:var(--text-sm); color:var(--color-text-muted); line-height:1.65; max-width:unset;">Planning a bungalow renovation in Singapore? Our team can visit your site, take measurements, and provide a full specification and quote.</p>
+              <a href="../../contact-us/" class="btn btn--accent" style="width:100%; justify-content:center; margin-top:var(--space-2);">Request a Site Visit</a>
+              <a href="tel:+6580229877" class="btn btn--outline" style="width:100%; justify-content:center;">Call Lee — 8022 9877</a>
+            </div>
+          </div>
+
+          <!-- Related products -->
+          <div class="sidebar-card reveal reveal--delay-2">
+            <div class="sidebar-card__header">Products Used</div>
+            <div class="sidebar-card__body">
+              <a href="/projects/doors.html#ty150" style="display:flex; gap:var(--space-3); align-items:center; text-decoration:none; padding:var(--space-3); background:var(--color-surface-offset); border-radius:var(--radius-md); margin-bottom:var(--space-2);">
+                <div style="width:36px; height:36px; background:var(--color-primary-highlight); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:var(--color-primary); flex-shrink:0;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="1"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+                </div>
+                <div>
+                  <div style="font-size:var(--text-xs); font-weight:700; color:var(--color-text);">TY150 Heavy Sliding Door</div>
+                  <div style="font-size:var(--text-xs); color:var(--color-text-muted);">5.0mm · 150mm frame · max 7m</div>
+                </div>
+              </a>
+              <a href="/projects/windows.html#pro110" style="display:flex; gap:var(--space-3); align-items:center; text-decoration:none; padding:var(--space-3); background:var(--color-surface-offset); border-radius:var(--radius-md);">
+                <div style="width:36px; height:36px; background:var(--color-primary-highlight); border-radius:var(--radius-sm); display:flex; align-items:center; justify-content:center; color:var(--color-primary); flex-shrink:0;">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 9h18"/></svg>
+                </div>
+                <div>
+                  <div style="font-size:var(--text-xs); font-weight:700; color:var(--color-text);">PRO110 Casement Window</div>
+                  <div style="font-size:var(--text-xs); color:var(--color-text-muted);">2.0mm · 110mm frame · tilt &amp; turn</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </aside><!-- /sidebar -->
+
+      </div><!-- /project-layout -->
+    </div>
+  </section>
+
+  <!-- Back to portfolio -->
+  <section class="section--sm" style="background:var(--color-surface-offset);">
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:var(--space-6);">
+      <a href="../../projects/" style="display:inline-flex; align-items:center; gap:var(--space-3); font-size:var(--text-sm); font-weight:600; color:var(--color-primary);">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5"/><polyline points="12 19 5 12 12 5"/></svg>
+        Back to All Projects
+      </a>
+      <a href="../../contact-us/" class="btn btn--accent">Start Your Project →</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="footer-placeholder"></div>
+<script src="../../js/nav.js"></script>
+<script src="../../js/main.js"></script>
+
+<script>
+// Before/After tab toggle
+document.querySelectorAll('.before-after__tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.before-after__tab').forEach(t => {
+      t.classList.remove('active');
+      t.setAttribute('aria-selected', 'false');
+    });
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+  });
+});
+</script>
+</body>
+</html>
