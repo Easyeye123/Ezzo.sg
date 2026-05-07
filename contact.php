@@ -17,6 +17,13 @@ const FROM_EMAIL  = 'no-reply@ezzo.sg';      // change to a real cPanel mailbox 
 const SITE_NAME   = 'EZZO.SG';
 
 function back_with(string $status, string $msg = ''): void {
+    // Don't allow caches or upstreams to retain the redirect (esp. ?status=ok).
+    header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+    header('Pragma: no-cache');
+    header('Expires: 0');
+    header('Referrer-Policy: strict-origin-when-cross-origin');
+    header('X-Content-Type-Options: nosniff');
+    header('X-Frame-Options: SAMEORIGIN');
     $url = '/contact-us/?status=' . rawurlencode($status);
     if ($msg !== '') $url .= '&msg=' . rawurlencode($msg);
     header('Location: ' . $url);
@@ -63,7 +70,12 @@ if ($rec['count'] > 8) {
 }
 
 // ---- Compose email -------------------------------------------------------
-$subject = '[' . SITE_NAME . '] Enquiry from ' . $name;
+// Strip any CR/LF from values that go into mail headers — defends against
+// header-injection attacks (Bcc smuggling, Subject splitting, etc.).
+$nameHeader  = preg_replace('/[\r\n]+/', ' ', $name);
+$emailHeader = preg_replace('/[\r\n]+/', '', $email);
+
+$subject = '[' . SITE_NAME . '] Enquiry from ' . $nameHeader;
 $bodyLines = [
     'New enquiry submitted from www.ezzo.sg',
     str_repeat('-', 40),
@@ -82,7 +94,7 @@ $body = implode("\r\n", $bodyLines);
 
 $headers = [];
 $headers[] = 'From: ' . SITE_NAME . ' <' . FROM_EMAIL . '>';
-$headers[] = 'Reply-To: ' . $name . ' <' . $email . '>';
+$headers[] = 'Reply-To: ' . $nameHeader . ' <' . $emailHeader . '>';
 $headers[] = 'Cc: ' . TO_EMAIL_CC;
 $headers[] = 'X-Mailer: PHP/' . phpversion();
 $headers[] = 'Content-Type: text/plain; charset=UTF-8';

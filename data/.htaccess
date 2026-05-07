@@ -1,11 +1,18 @@
-# Allow JSON reads (public site fetches data/projects.json).
-# Block other file types.
-<FilesMatch "\.(php|phtml|sh|env|ini|log|bak|swp)$">
+# Deny everything by default; explicitly allow only public data files.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order deny,allow
+  Deny from all
+</IfModule>
+
+<Files "projects.json">
   <IfModule mod_authz_core.c>
-    Require all denied
+    Require all granted
   </IfModule>
   <IfModule !mod_authz_core.c>
-    Order deny,allow
-    Deny from all
+    Order allow,deny
+    Allow from all
   </IfModule>
-</FilesMatch>
+</Files>

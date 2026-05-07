@@ -71,9 +71,13 @@ const FOOTER_HTML = `
           Blk 15 Kaki Bukit Rd 4, #01-44<br>
           Singapore 417808</p>
           <p style="margin-top:1rem">
-            <a href="mailto:david@ezzogenics.com">david@ezzogenics.com</a><br>
+            <strong>David</strong> · <a href="tel:+6596320750">+65 9632 0750</a> · <a href="https://wa.me/6596320750" target="_blank" rel="noopener">WhatsApp</a><br>
+            <strong>Lee</strong> · <a href="tel:+6580229877">+65 8022 9877</a><br>
+            <strong>Office</strong> · <a href="tel:+6569683098">+65 6968 3098</a>
+          </p>
+          <p style="margin-top:0.5rem">
             <a href="mailto:admin@ezzogenics.com">admin@ezzogenics.com</a><br>
-            <a href="https://wa.me/6596320750" target="_blank" rel="noopener">WhatsApp +65 9632 0750</a>
+            <a href="mailto:david@ezzogenics.com">david@ezzogenics.com</a>
           </p>
           <p style="margin-top:0.5rem; font-size:var(--text-xs); color:var(--color-text-faint)">
             A brand under Ezzogenics Construction Solutions
