@@ -1,0 +1,121 @@
+# EZZO.SG — root .htaccess
+# Apache 2.4 / cPanel-friendly. Single source of truth for HTTPS canonicalisation,
+# trailing-slash 301s, security headers, compression, and asset cache control.
+
+Options -Indexes
+ServerSignature Off
+
+# ── Block direct access to sensitive files ─────────────────────────────────
+<FilesMatch "(^\.|\.(env|git|gitignore|gitattributes|md|py|sh|mjs|json|lock|log|bak|swp|swo|orig|tmp|patch)$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+  </IfModule>
+</FilesMatch>
+# Re-allow the public structured-data files we *do* want crawlable.
+<Files "robots.txt">
+  <IfModule mod_authz_core.c>
+    Require all granted
+  </IfModule>
+</Files>
+<Files "sitemap.xml">
+  <IfModule mod_authz_core.c>
+    Require all granted
+  </IfModule>
+</Files>
+
+# ── HTTPS + www canonicalisation, trailing-slash 301 ───────────────────────
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Force HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+  # Force www host
+  RewriteCond %{HTTP_HOST} ^ezzo\.sg$ [NC]
+  RewriteRule ^ https://www.ezzo.sg%{REQUEST_URI} [R=301,L]
+
+  # Add trailing slash to directories that are missing one
+  # (matches /foo when /foo is a directory and there's no extension)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ /$1/ [R=301,L]
+
+  # Block hidden files / directories beginning with a dot (.git, .env, etc.)
+  RewriteRule "(^|/)\." - [F]
+
+  # Block direct access to internal scripts directories
+  RewriteRule ^_scripts_internal/ - [F,L]
+  RewriteRule ^scripts/ - [F,L]
+</IfModule>
+
+# ── Security headers ───────────────────────────────────────────────────────
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=(), midi=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set Cross-Origin-Resource-Policy "same-origin"
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+
+  # Drop the legacy server tokens
+  Header always unset X-Powered-By
+  Header always unset Server
+</IfModule>
+
+# ── Compression ────────────────────────────────────────────────────────────
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE application/xml application/rss+xml application/atom+xml
+  AddOutputFilterByType DEFLATE image/svg+xml application/wasm font/ttf font/otf font/woff font/woff2
+</IfModule>
+
+# ── Cache control ──────────────────────────────────────────────────────────
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 0 seconds"
+  ExpiresByType text/xml "access plus 0 seconds"
+  ExpiresByType text/plain "access plus 0 seconds"
+  ExpiresByType application/json "access plus 0 seconds"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js|jpe?g|png|webp|svg|ico|woff2?|ttf|otf)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html?|xml|json)$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# ── MIME hardening ─────────────────────────────────────────────────────────
+<IfModule mod_mime.c>
+  AddType application/javascript .mjs
+  AddType image/svg+xml .svg
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddCharset UTF-8 .html .css .js .mjs .json .xml .txt
+</IfModule>
+
+# ── ErrorDocument ──────────────────────────────────────────────────────────
+ErrorDocument 404 /404.html
