@@ -12,15 +12,19 @@ const NAV_HTML = `
 <header class="site-header" role="banner">
   <div class="container">
     <nav class="nav" role="navigation" aria-label="Main navigation">
-      <a href="/" class="nav__logo" aria-label="EZZO.SG Home">
-        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-          <rect width="36" height="36" rx="6" fill="#1a3a5c"/>
-          <path d="M8 10h14v3H11v4h10v3H11v4h11v3H8V10z" fill="#b08a4a"/>
-          <rect x="24" y="10" width="3" height="16" fill="rgba(255,255,255,0.3)"/>
+      <a href="/" class="nav__logo" aria-label="EZZO.SG Home — Aluminium Doors and Windows Singapore">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true" role="img">
+          <title>EZZO.SG aluminium frame mark</title>
+          <rect x="0.5" y="0.5" width="39" height="39" rx="3" fill="#0f1714" stroke="#c08d4a" stroke-width="1"/>
+          <rect x="7" y="6" width="26" height="28" fill="none" stroke="#c08d4a" stroke-width="1.6"/>
+          <line x1="20" y1="6" x2="20" y2="34" stroke="#c08d4a" stroke-width="1.2"/>
+          <line x1="7" y1="20" x2="33" y2="20" stroke="#c08d4a" stroke-width="0.9" stroke-opacity="0.85"/>
+          <rect x="10" y="9" width="7.5" height="22" fill="rgba(192,141,74,0.12)"/>
+          <line x1="17.5" y1="9" x2="17.5" y2="31" stroke="#c08d4a" stroke-width="0.5" stroke-opacity="0.6"/>
         </svg>
         <div>
           <div class="nav__logo-text">EZZO<span style="color:var(--color-accent)">.</span>SG</div>
-          <div class="nav__logo-sub">Premium Living Systems</div>
+          <div class="nav__logo-sub">Aluminium Doors &amp; Windows</div>
         </div>
       </a>
 
@@ -35,6 +39,16 @@ const NAV_HTML = `
             <li><a href="/products/skylights/">Skylights</a></li>
             <li><a href="/products/interior-doors/">Interior Doors</a></li>
             <li><a href="/products/premium-aluminium-doors/">Premium Aluminium Doors</a></li>
+          </ul>
+        </li>
+        <li class="nav__dropdown">
+          <a href="/catalogues/" aria-haspopup="true">Catalogues ▾</a>
+          <ul class="nav__dropdown-menu" role="list" aria-label="Catalogues submenu">
+            <li><a href="/catalogues/">All Catalogues</a></li>
+            <li><a href="/catalogues/aluminium-doors-windows/">Aluminium Doors &amp; Windows</a></li>
+            <li><a href="/catalogues/premium-aluminium-doors/">Premium Door</a></li>
+            <li><a href="/catalogues/sunshade/">Sunshade Systems</a></li>
+            <li><a href="/catalogues/gates/">Aluminium Gates</a></li>
           </ul>
         </li>
         <li><a href="/projects/">Projects</a></li>
@@ -104,6 +118,17 @@ const FOOTER_HTML = `
           <li><a href="/gallery/">Gallery</a></li>
           <li><a href="/blog/">Blog &amp; Insights</a></li>
           <li><a href="/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Catalogues</h3>
+        <ul class="footer-col__links" role="list">
+          <li><a href="/catalogues/">All Catalogues</a></li>
+          <li><a href="/catalogues/aluminium-doors-windows/">Aluminium Doors &amp; Windows</a></li>
+          <li><a href="/catalogues/premium-aluminium-doors/">Premium Door</a></li>
+          <li><a href="/catalogues/sunshade/">Sunshade Systems</a></li>
+          <li><a href="/catalogues/gates/">Aluminium Gates</a></li>
         </ul>
       </div>
 

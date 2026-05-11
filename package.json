@@ -1,6 +1,6 @@
 {
   "name": "ezzo-site",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "EZZO.SG — Premium aluminium doors, windows and skylights for Singapore. Static, cPanel-deployable HTML/CSS/JS site with a PHP portfolio admin and contact endpoint. The project root IS the deploy target — no build step is required. A minimal Vite dev server is included for local preview and live reload.",
   "type": "module",

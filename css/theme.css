@@ -1,6 +1,7 @@
 /* ============================================================
-   EZZO.SG — Mixed Italian Theme Override
-   Combines Palazzo Dark × Milanese Minimal × Riviera Light
+   EZZO.SG — Industrial Contractor Theme
+   Aluminium-supplier visual system: dark green/charcoal surfaces,
+   warm aluminium-bronze accents, structured cards, strong contrast.
 
    Load AFTER tokens.css, base.css, components.css.
    Overrides token values and extends component rules.
@@ -12,51 +13,54 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
 
 /* ============================================================
-   TOKEN OVERRIDES — Mixed Italian Palette
+   TOKEN OVERRIDES — Industrial Contractor Palette
+   Dark green/charcoal × aluminium-bronze
    ============================================================ */
 :root {
-  /* ── Surfaces: Riviera warm linen ─────────────────── */
-  --color-bg:              #faf8f4;   /* warm linen */
-  --color-surface:         #f2ede5;   /* Riviera sand */
+  /* ── Surfaces: cool neutral, structured ───────────── */
+  --color-bg:              #f5f6f5;   /* soft aluminium neutral */
+  --color-surface:         #ebede9;   /* light frame surface */
   --color-surface-2:       #ffffff;
-  --color-surface-offset:  #ebe5d9;   /* warm parchment */
-  --color-surface-offset-2:#e2dbd0;
-  --color-surface-dynamic: #d9d0c4;
+  --color-surface-offset:  #e2e5e1;
+  --color-surface-offset-2:#d6d9d4;
+  --color-surface-dynamic: #c8ccc6;
 
-  /* ── Text: warm near-black ────────────────────────── */
-  --color-text:        #1e1a16;
-  --color-text-muted:  #7a6f63;
-  --color-text-faint:  #b0a69a;
-  --color-text-inverse:#faf8f4;
+  /* ── Text: deep charcoal ──────────────────────────── */
+  --color-text:        #131a17;
+  --color-text-muted:  #5b6660;
+  --color-text-faint:  #98a09a;
+  --color-text-inverse:#f5f6f5;
 
-  /* ── Primary: Palazzo near-black ─────────────────── */
-  --color-primary:          #0d0d0b;
-  --color-primary-hover:    #1a1a18;
-  --color-primary-active:   #262620;
-  --color-primary-highlight:#e8e0d0;
+  /* ── Primary: industrial dark green ───────────────── */
+  --color-primary:          #1b2a23;   /* deep forest/industrial */
+  --color-primary-hover:    #243832;
+  --color-primary-active:   #2e463f;
+  --color-primary-highlight:#dbe4df;
 
-  /* ── Accent: Palazzo warm gold ────────────────────── */
-  --color-accent:           #c9a55a;
-  --color-accent-hover:     #e0bc72;
-  --color-accent-active:    #d4ad62;
-  --color-accent-highlight: #f5edda;
+  /* ── Accent: aluminium-bronze (warm metal) ────────── */
+  --color-accent:           #c08d4a;
+  --color-accent-hover:     #d6a261;
+  --color-accent-active:    #a8783a;
+  --color-accent-highlight: #f3e7d3;
 
-  /* ── Borders: warm neutral hairlines ─────────────── */
-  --color-border:   #d4cbbf;
-  --color-divider:  #e2ddd4;
+  /* ── Borders: cool neutral hairlines ─────────────── */
+  --color-border:   #cdd2cd;
+  --color-divider:  #dde1dc;
 
   /* ── Fonts ─────────────────────────────────────────── */
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body:    'DM Sans', 'Helvetica Neue', sans-serif;
   --font-ui:      'DM Sans', 'Helvetica Neue', sans-serif;
 
-  /* ── Shadows: warm-tinted, no blue cast ───────────── */
-  --shadow-sm: 0 1px 3px rgba(30, 22, 12, 0.06);
-  --shadow-md: 0 4px 16px rgba(30, 22, 12, 0.08);
-  --shadow-lg: 0 12px 40px rgba(30, 22, 12, 0.12);
-  --shadow-xl: 0 24px 64px rgba(30, 22, 12, 0.16);
+  /* ── Shadows: cool-tinted ────────────────────────── */
+  --shadow-sm: 0 1px 3px rgba(19, 26, 23, 0.06);
+  --shadow-md: 0 4px 16px rgba(19, 26, 23, 0.10);
+  --shadow-lg: 0 12px 40px rgba(19, 26, 23, 0.14);
+  --shadow-xl: 0 24px 64px rgba(19, 26, 23, 0.18);
 
-  /* ── Terracotta accent (Riviera, low usage) ─────── */
+  /* ── Industrial dark for dark sections ───────────── */
+  --color-industrial-dark: #0f1714;
+  --color-industrial-line: rgba(192, 141, 74, 0.30);
   --color-terracotta: #b85c38;
   --color-terracotta-light: #f5e8e2;
 }
@@ -66,10 +70,10 @@
    NAVIGATION — Dark Palazzo
    ============================================================ */
 .site-header {
-  background: #0d0d0b;
+  background: #0f1714;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-  border-bottom: 1px solid rgba(201, 165, 90, 0.30); /* gold hairline */
+  border-bottom: 1px solid rgba(192, 141, 74, 0.30); /* gold hairline */
 }
 .site-header--scrolled {
   box-shadow: 0 1px 24px rgba(0, 0, 0, 0.45);
@@ -85,7 +89,7 @@
   color: var(--color-accent) !important;
 }
 .nav__logo-sub {
-  color: rgba(201, 165, 90, 0.60);
+  color: rgba(192, 141, 74, 0.60);
 }
 
 /* Nav links: warm white on dark */
@@ -102,8 +106,8 @@
 
 /* Dropdown on dark nav */
 .nav__dropdown-menu {
-  background: #141410;
-  border: 1px solid rgba(201, 165, 90, 0.22);
+  background: #141d19;
+  border: 1px solid rgba(192, 141, 74, 0.22);
   border-radius: 0; /* Milanese: zero radius */
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
 }
@@ -112,31 +116,31 @@
   border-radius: 0;
 }
 .nav__dropdown-menu a:hover {
-  background: rgba(201, 165, 90, 0.10);
+  background: rgba(192, 141, 74, 0.10);
   color: var(--color-accent);
 }
 
 /* Theme toggle on dark */
 .theme-toggle {
-  color: rgba(201, 165, 90, 0.70);
-  border-color: rgba(201, 165, 90, 0.25);
+  color: rgba(192, 141, 74, 0.70);
+  border-color: rgba(192, 141, 74, 0.25);
 }
 .theme-toggle:hover {
-  background: rgba(201, 165, 90, 0.12);
+  background: rgba(192, 141, 74, 0.12);
   color: var(--color-accent);
 }
 
 /* Hamburger on dark */
 .nav__hamburger {
   color: rgba(250, 248, 244, 0.70);
-  border-color: rgba(201, 165, 90, 0.25);
+  border-color: rgba(192, 141, 74, 0.25);
 }
 
 /* Mobile nav opens to dark */
 @media (max-width: 900px) {
   .nav__links--open {
-    background: #141410;
-    border-bottom: 1px solid rgba(201, 165, 90, 0.22);
+    background: #141d19;
+    border-bottom: 1px solid rgba(192, 141, 74, 0.22);
   }
   .nav__links--open a {
     color: rgba(250, 248, 244, 0.75);
@@ -148,15 +152,15 @@
    HERO — Palazzo Dark with Gold Drama
    ============================================================ */
 .hero {
-  background: #0d0d0b;
+  background: #0f1714;
   min-height: 100vh;
 }
 .hero__bg {
   background: linear-gradient(
     150deg,
-    rgba(13, 13, 11, 0.96) 0%,
-    rgba(26, 20, 10, 0.80) 50%,
-    rgba(13, 13, 11, 0.95) 100%
+    rgba(15, 23, 20, 0.96) 0%,
+    rgba(31, 47, 41, 0.78) 50%,
+    rgba(15, 23, 20, 0.95) 100%
   );
 }
 .hero__eyebrow {
@@ -177,7 +181,7 @@
   font-style: italic;
 }
 .hero__stats {
-  border-top: 1px solid rgba(201, 165, 90, 0.20);
+  border-top: 1px solid rgba(192, 141, 74, 0.20);
 }
 
 
@@ -185,7 +189,7 @@
    PAGE HERO — Interior dark headers
    ============================================================ */
 .page-hero {
-  background: #0d0d0b;
+  background: #0f1714;
 }
 .page-hero__eyebrow {
   color: var(--color-accent);
@@ -200,9 +204,9 @@
    CTA BANNER — Palazzo dark, gold accents
    ============================================================ */
 .cta-banner {
-  background: #0d0d0b;
+  background: #0f1714;
   border-radius: 0; /* Milanese: sharp geometry */
-  border: 1px solid rgba(201, 165, 90, 0.22);
+  border: 1px solid rgba(192, 141, 74, 0.22);
 }
 .cta-banner__title {
   font-style: italic;
@@ -232,14 +236,14 @@
 /* Primary = gold background, dark text */
 .btn--primary {
   background: var(--color-accent);
-  color: #0d0d0b;
+  color: #0f1714;
   border-color: var(--color-accent);
   font-weight: 600;
 }
 .btn--primary:hover {
   background: var(--color-accent-hover);
   border-color: var(--color-accent-hover);
-  color: #0d0d0b;
+  color: #0f1714;
 }
 
 /* Accent = outlined gold, fills on hover */
@@ -250,17 +254,17 @@
 }
 .btn--accent:hover {
   background: var(--color-accent);
-  color: #0d0d0b;
+  color: #0f1714;
 }
 
 /* Outline-light on dark backgrounds */
 .btn--outline-light {
   border-radius: 16px;
-  border-color: rgba(201, 165, 90, 0.45);
+  border-color: rgba(192, 141, 74, 0.45);
   color: rgba(250, 248, 244, 0.90);
 }
 .btn--outline-light:hover {
-  background: rgba(201, 165, 90, 0.14);
+  background: rgba(192, 141, 74, 0.14);
   border-color: var(--color-accent);
   color: var(--color-accent);
 }
@@ -361,8 +365,8 @@
    ============================================================ */
 .tag--accent {
   background: var(--color-accent-highlight);
-  color: #8a6b2a;
-  border: 1px solid rgba(201, 165, 90, 0.30);
+  color: #7a5320;
+  border: 1px solid rgba(192, 141, 74, 0.30);
 }
 
 /* Terracotta tag variant — Riviera (very low usage) */
@@ -385,8 +389,8 @@
    FOOTER — Palazzo dark
    ============================================================ */
 .site-footer {
-  background: #0d0d0b;
-  border-top: 1px solid rgba(201, 165, 90, 0.18);
+  background: #0f1714;
+  border-top: 1px solid rgba(192, 141, 74, 0.18);
 }
 .footer-brand__logo {
   color: #faf8f4;
@@ -403,7 +407,7 @@
   color: rgba(250, 248, 244, 0.55);
 }
 .footer-brand__contact a {
-  color: rgba(201, 165, 90, 0.80);
+  color: rgba(192, 141, 74, 0.80);
 }
 .footer-brand__contact a:hover {
   color: var(--color-accent);
@@ -419,7 +423,7 @@
   color: var(--color-accent);
 }
 .footer-bottom {
-  border-top: 1px solid rgba(201, 165, 90, 0.12);
+  border-top: 1px solid rgba(192, 141, 74, 0.12);
 }
 .footer-bottom p {
   color: rgba(250, 248, 244, 0.30);
@@ -437,7 +441,7 @@
 }
 .feature-item__icon {
   background: var(--color-accent-highlight);
-  color: #8a6b2a;
+  color: #7a5320;
   border-radius: 0;
 }
 
@@ -455,7 +459,7 @@
   color: var(--color-accent);
 }
 .category-card__overlay {
-  background: linear-gradient(to top, rgba(13, 13, 11, 0.90) 0%, rgba(13, 13, 11, 0.15) 55%, transparent 100%);
+  background: linear-gradient(to top, rgba(15, 23, 20, 0.90) 0%, rgba(15, 23, 20, 0.18) 55%, transparent 100%);
 }
 
 
@@ -511,14 +515,14 @@
    ============================================================ */
 .glass-option {
   border-radius: 0;
-  border-color: rgba(201, 165, 90, 0.30);
+  border-color: rgba(192, 141, 74, 0.30);
   background: var(--color-accent-highlight);
-  color: #6a4f20;
+  color: #5e4218;
   font-weight: 600;
 }
 .glass-option:hover {
   background: var(--color-accent);
-  color: #0d0d0b;
+  color: #0f1714;
   border-color: var(--color-accent);
 }
 
@@ -537,7 +541,7 @@
    SECTION — Dark variant
    ============================================================ */
 .section--dark {
-  background: #0d0d0b;
+  background: #0f1714;
 }
 .section--warm {
   background: var(--color-surface);
@@ -614,9 +618,9 @@
    PRODUCT SECTION HEADER — Dark with gold
    ============================================================ */
 .product-section-hd {
-  background: #0d0d0b;
+  background: #0f1714;
   padding: clamp(var(--space-12), 6vw, var(--space-20));
-  border-bottom: 1px solid rgba(201, 165, 90, 0.15);
+  border-bottom: 1px solid rgba(192, 141, 74, 0.15);
 }
 .product-section-hd__label {
   font-size: var(--text-xs);
@@ -776,7 +780,7 @@
    ============================================================ */
 .divider--gold {
   border: none;
-  border-top: 1px solid rgba(201, 165, 90, 0.30);
+  border-top: 1px solid rgba(192, 141, 74, 0.30);
 }
 
 
@@ -915,7 +919,7 @@
 .emd-drawing__icon {
   width: 36px; height: 36px;
   background: var(--color-accent);
-  color: #0d0d0b;
+  color: #0f1714;
   display: flex; align-items: center; justify-content: center;
   flex-shrink: 0;
 }
