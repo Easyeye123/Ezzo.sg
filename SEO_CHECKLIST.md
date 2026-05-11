@@ -62,6 +62,38 @@ Applied to every public HTML file. The `npm run qa` script enforces items
   *"where required by consultant / supplier specification"*.
 - Project counts and ratings only quoted when the source confirms the number.
 
+## Contractor / supplier tone rules (v0.1.2)
+
+EZZO.SG is the supplier brand of a construction-solutions company. Copy must
+read like a technical product datasheet, not like luxury-developer marketing.
+Do not use the following phrases or their near-synonyms anywhere on the site:
+
+- **Unsupported superlatives** — *superior, world-class, best-in-class,
+  unmatched, unparalleled, leading provider, no.1, number one*.
+- **Luxury-developer adjectives** — *exquisite, breathtaking, stunning,
+  magnificent, spectacular, luxurious, elegant, sophisticated, discerning,
+  pristine, flawless, timeless, bespoke, curated, artisan, crafted to
+  perfection, masterpiece, pinnacle, epitome*.
+- **Marketing-action verbs without a concrete result** — *transform your home,
+  redefine, reimagine, elevate your space, effortless / effortlessly* (use
+  "low operating force", "cleaned from inside the building", etc., instead).
+- **Hard performance claims without qualification** — never write *"best
+  acoustic performance"*, *"guaranteed water-tightness"*, *"certified thermal
+  break"* without qualifying with *"subject to product selection and site
+  conditions"* / *"where required by consultant specification"* /
+  *"per supplier datasheet"*.
+
+Acceptable factual uses of restricted words (do **not** flag these):
+
+- *"Best suited for"*, *"best for"*, *"best paired with"* — adjective + noun.
+- *"premium"* used only as a product positioning tier (e.g. *"Premium —
+  Large West-Facing"* tier label, *"premium aluminium doors"* product
+  category), never as a self-praising adjective.
+- *"Designed for Light, Built for Living"* — established brand tagline.
+- *"craft"* in compound technical nouns (*"aircraft"*, *"craft beer"* — not
+  used on this site, but the substring may appear in factual words; check
+  whole-word matches before editing).
+
 ## Deliberately NOT in the site
 
 - `example.com`, `readdy.ai`, `placehold.co` URLs.
