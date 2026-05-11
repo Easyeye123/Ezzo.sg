@@ -1,5 +1,31 @@
 # EZZO.SG — Releases
 
+## v0.1.1 — SEO polish
+
+**Date:** May 2026
+**Domain:** https://www.ezzo.sg
+
+### What's in this release
+
+- Tightened four page titles over 60 characters (blog index, contact-us, FAQ,
+  IGU-configuration blog post) without losing primary keywords.
+- Tightened three meta descriptions over 160 characters (contact-us,
+  thermal-break blog post, premium aluminium doors).
+- Added missing `og:image` and `og:locale` tags (and matching Twitter Card
+  metadata) on `/projects/`, `/projects/bukit-timah-bungalow-windows-doors/`,
+  `/contact-us/`, `/blog/`, and
+  `/blog/sound-insulation-insulated-glass-units-singapore/`.
+- Aligned `/products/skylights/` `og:title` with its `<title>`.
+- Assigned product-specific Open Graph images to product pages
+  (`/products/`, `/products/windows/`, `/products/skylights/`,
+  `/products/interior-doors/`, `/products/premium-aluminium-doors/`),
+  using existing imagery only.
+- Bumped source archive references from `v0.1.0` to `v0.1.1`.
+
+### Source archive
+
+`dist/ezzo-site-v0.1.1-source.zip` — clean source for review.
+
 ## v0.1.0 — initial production candidate
 
 **Date:** May 2025

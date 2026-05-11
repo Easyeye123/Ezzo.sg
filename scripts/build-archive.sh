@@ -5,7 +5,7 @@
 # uploaded user content, and admin runtime state.
 set -euo pipefail
 
-VERSION="${VERSION:-0.1.0}"
+VERSION="${VERSION:-0.1.1}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT_DIR="${ROOT}/dist"
 OUT="${OUT_DIR}/ezzo-site-v${VERSION}-source.zip"
