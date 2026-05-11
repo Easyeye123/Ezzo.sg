@@ -45,7 +45,7 @@ for the public site; `npm run build` is a deliberate no-op.
 1. Build the source zip:
    ```bash
    bash scripts/build-archive.sh
-   # → dist/ezzo-site-v0.1.0-source.zip
+   # → dist/ezzo-site-v0.1.1-source.zip
    ```
 2. Upload the zip via cPanel File Manager into `public_html/`, **Extract**.
 3. Make sure these directories are writable by the PHP process:
